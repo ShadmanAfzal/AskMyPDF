@@ -1,0 +1,903 @@
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..7997db7
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,444 @@
++# Python-generated files
++__pycache__/
++*.py[oc]
++build/
++dist/
++wheels/
++*.egg-info
++
++# Virtual environments
++.venv
++# Byte-compiled / optimized / DLL files
++__pycache__/
++*.py[codz]
++*$py.class
++
++# C extensions
++*.so
++
++# Distribution / packaging
++.Python
++build/
++develop-eggs/
++dist/
++downloads/
++eggs/
++.eggs/
++lib/
++lib64/
++parts/
++sdist/
++var/
++wheels/
++share/python-wheels/
++*.egg-info/
++.installed.cfg
++*.egg
++MANIFEST
++
++# PyInstaller
++#   Usually these files are written by a python script from a template
++#   before PyInstaller builds the exe, so as to inject date/other infos into it.
++*.manifest
++*.spec
++
++# Installer logs
++pip-log.txt
++pip-delete-this-directory.txt
++
++# Unit test / coverage reports
++htmlcov/
++.tox/
++.nox/
++.coverage
++.coverage.*
++.cache
++nosetests.xml
++coverage.xml
++*.cover
++*.py.cover
++.hypothesis/
++.pytest_cache/
++cover/
++
++# Translations
++*.mo
++*.pot
++
++# Django stuff:
++*.log
++local_settings.py
++db.sqlite3
++db.sqlite3-journal
++
++# Flask stuff:
++instance/
++.webassets-cache
++
++# Scrapy stuff:
++.scrapy
++
++# Sphinx documentation
++docs/_build/
++
++# PyBuilder
++.pybuilder/
++target/
++
++# Jupyter Notebook
++.ipynb_checkpoints
++
++# IPython
++profile_default/
++ipython_config.py
++
++# pyenv
++#   For a library or package, you might want to ignore these files since the code is
++#   intended to run in multiple environments; otherwise, check them in:
++# .python-version
++
++# pipenv
++#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
++#   However, in case of collaboration, if having platform-specific dependencies or dependencies
++#   having no cross-platform support, pipenv may install dependencies that don't work, or not
++#   install all needed dependencies.
++# Pipfile.lock
++
++# UV
++#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
++#   This is especially recommended for binary packages to ensure reproducibility, and is more
++#   commonly ignored for libraries.
++# uv.lock
++
++# poetry
++#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
++#   This is especially recommended for binary packages to ensure reproducibility, and is more
++#   commonly ignored for libraries.
++#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
++# poetry.lock
++# poetry.toml
++
++# pdm
++#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
++#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
++#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
++# pdm.lock
++# pdm.toml
++.pdm-python
++.pdm-build/
++
++# pixi
++#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
++# pixi.lock
++#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
++#   in the .venv directory. It is recommended not to include this directory in version control.
++.pixi
++
++# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
++__pypackages__/
++
++# Celery stuff
++celerybeat-schedule
++celerybeat.pid
++
++# Redis
++*.rdb
++*.aof
++*.pid
++
++# RabbitMQ
++mnesia/
++rabbitmq/
++rabbitmq-data/
++
++# ActiveMQ
++activemq-data/
++
++# SageMath parsed files
++*.sage.py
++
++# Environments
++.env
++.envrc
++.venv
++env/
++venv/
++ENV/
++env.bak/
++venv.bak/
++
++# Spyder project settings
++.spyderproject
++.spyproject
++
++# Rope project settings
++.ropeproject
++
++# mkdocs documentation
++/site
++
++# mypy
++.mypy_cache/
++.dmypy.json
++dmypy.json
++
++# Pyre type checker
++.pyre/
++
++# pytype static type analyzer
++.pytype/
++
++# Cython debug symbols
++cython_debug/
++
++# PyCharm
++#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
++#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
++#   and can be added to the global gitignore or merged into this file.  For a more nuclear
++#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
++# .idea/
++
++# Abstra
++#   Abstra is an AI-powered process automation framework.
++#   Ignore directories containing user credentials, local state, and settings.
++#   Learn more at https://abstra.io/docs
++.abstra/
++
++# Visual Studio Code
++#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore 
++#   that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
++#   and can be added to the global gitignore or merged into this file. However, if you prefer, 
++#   you could uncomment the following to ignore the entire vscode folder
++# .vscode/
++
++# Ruff stuff:
++.ruff_cache/
++
++# PyPI configuration file
++.pypirc
++
++# Marimo
++marimo/_static/
++marimo/_lsp/
++__marimo__/
++
++# Streamlit
++.streamlit/secrets.toml
++# Byte-compiled / optimized / DLL files
++__pycache__/
++*.py[codz]
++*$py.class
++
++# C extensions
++*.so
++
++# Distribution / packaging
++.Python
++build/
++develop-eggs/
++dist/
++downloads/
++eggs/
++.eggs/
++lib/
++lib64/
++parts/
++sdist/
++var/
++wheels/
++share/python-wheels/
++*.egg-info/
++.installed.cfg
++*.egg
++MANIFEST
++
++# PyInstaller
++#   Usually these files are written by a python script from a template
++#   before PyInstaller builds the exe, so as to inject date/other infos into it.
++*.manifest
++*.spec
++
++# Installer logs
++pip-log.txt
++pip-delete-this-directory.txt
++
++# Unit test / coverage reports
++htmlcov/
++.tox/
++.nox/
++.coverage
++.coverage.*
++.cache
++nosetests.xml
++coverage.xml
++*.cover
++*.py.cover
++.hypothesis/
++.pytest_cache/
++cover/
++
++# Translations
++*.mo
++*.pot
++
++# Django stuff:
++*.log
++local_settings.py
++db.sqlite3
++db.sqlite3-journal
++
++# Flask stuff:
++instance/
++.webassets-cache
++
++# Scrapy stuff:
++.scrapy
++
++# Sphinx documentation
++docs/_build/
++
++# PyBuilder
++.pybuilder/
++target/
++
++# Jupyter Notebook
++.ipynb_checkpoints
++
++# IPython
++profile_default/
++ipython_config.py
++
++# pyenv
++#   For a library or package, you might want to ignore these files since the code is
++#   intended to run in multiple environments; otherwise, check them in:
++# .python-version
++
++# pipenv
++#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
++#   However, in case of collaboration, if having platform-specific dependencies or dependencies
++#   having no cross-platform support, pipenv may install dependencies that don't work, or not
++#   install all needed dependencies.
++# Pipfile.lock
++
++# UV
++#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
++#   This is especially recommended for binary packages to ensure reproducibility, and is more
++#   commonly ignored for libraries.
++# uv.lock
++
++# poetry
++#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
++#   This is especially recommended for binary packages to ensure reproducibility, and is more
++#   commonly ignored for libraries.
++#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
++# poetry.lock
++# poetry.toml
++
++# pdm
++#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
++#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
++#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
++# pdm.lock
++# pdm.toml
++.pdm-python
++.pdm-build/
++
++# pixi
++#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
++# pixi.lock
++#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
++#   in the .venv directory. It is recommended not to include this directory in version control.
++.pixi
++
++# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
++__pypackages__/
++
++# Celery stuff
++celerybeat-schedule
++celerybeat.pid
++
++# Redis
++*.rdb
++*.aof
++*.pid
++
++# RabbitMQ
++mnesia/
++rabbitmq/
++rabbitmq-data/
++
++# ActiveMQ
++activemq-data/
++
++# SageMath parsed files
++*.sage.py
++
++# Environments
++.env
++.envrc
++.venv
++env/
++venv/
++ENV/
++env.bak/
++venv.bak/
++
++# Spyder project settings
++.spyderproject
++.spyproject
++
++# Rope project settings
++.ropeproject
++
++# mkdocs documentation
++/site
++
++# mypy
++.mypy_cache/
++.dmypy.json
++dmypy.json
++
++# Pyre type checker
++.pyre/
++
++# pytype static type analyzer
++.pytype/
++
++# Cython debug symbols
++cython_debug/
++
++# PyCharm
++#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
++#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
++#   and can be added to the global gitignore or merged into this file.  For a more nuclear
++#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
++# .idea/
++
++# Abstra
++#   Abstra is an AI-powered process automation framework.
++#   Ignore directories containing user credentials, local state, and settings.
++#   Learn more at https://abstra.io/docs
++.abstra/
++
++# Visual Studio Code
++#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore 
++#   that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
++#   and can be added to the global gitignore or merged into this file. However, if you prefer, 
++#   you could uncomment the following to ignore the entire vscode folder
++# .vscode/
++
++# Ruff stuff:
++.ruff_cache/
++
++# PyPI configuration file
++.pypirc
++
++# Marimo
++marimo/_static/
++marimo/_lsp/
++__marimo__/
++
++# Streamlit
++.streamlit/secrets.toml
++
++chroma/
+\ No newline at end of file
+diff --git a/.python-version b/.python-version
+new file mode 100644
+index 0000000..e4fba21
+--- /dev/null
++++ b/.python-version
+@@ -0,0 +1 @@
++3.12
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..0c8b6f3
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,180 @@
++# PDF RAG System
++
++A Retrieval-Augmented Generation (RAG) system built with FastAPI, ChromaDB, and Ollama for querying PDF documents using natural language.
++
++## Features
++
++- **PDF Document Indexing**: Automatically extract and index PDF documents with embeddings
++- **Semantic Search**: Query documents using natural language with vector similarity search
++- **Streaming Responses**: Real-time streaming answers powered by Ollama
++- **Incremental Indexing**: Only processes new PDF files, skipping already indexed documents
++- **FastAPI Backend**: RESTful API with automatic documentation
++
++## Tech Stack
++
++- **FastAPI**: Modern web framework for building APIs
++- **ChromaDB**: Vector database for storing and querying embeddings
++- **Ollama**: Local LLM for generating embeddings and responses
++- **PyPDF**: PDF text extraction
++- **Pydantic**: Data validation and settings management
++
++## Requirements
++
++- Python >= 3.12
++- Ollama installed locally with `nomic-embed-text` model
++
++## Installation
++
++1. Clone the repository:
++```bash
++git clone <repository-url>
++cd RAG-system
++```
++
++2. Install dependencies using uv:
++```bash
++uv sync
++```
++
++3. Install Ollama and pull required models:
++```bash
++ollama pull nomic-embed-text
++ollama pull llama3  # or your preferred chat model
++```
++
++## Project Structure
++
++```
++RAG-system/
++├── server/              # FastAPI application
++│   ├── main.py         # API routes and endpoints
++│   ├── croma_client.py # ChromaDB client wrapper
++│   ├── llm.py          # LLM streaming logic
++│   ├── config.py       # Configuration settings
++│   ├── dependencies.py # FastAPI dependencies
++│   └── schema.py       # Pydantic schemas
++├── scripts/
++│   └── generate_embeddings.py  # PDF indexing script
++├── pdf/                # Place your PDF files here
++├── chroma/            # ChromaDB persistent storage
++└── pyproject.toml     # Project dependencies
++```
++
++## Usage
++
++### 1. Index PDF Documents
++
++Place your PDF files in the `pdf/` directory, then run:
++
++```bash
++uv run python scripts/generate_embeddings.py
++```
++
++This script will:
++- Scan the `pdf/` directory for PDF files
++- Extract text from each PDF
++- Split text into chunks with overlap
++- Generate embeddings using Ollama's `nomic-embed-text` model
++- Store embeddings in ChromaDB
++- Skip already indexed files on subsequent runs
++
++### 2. Start the API Server
++
++```bash
++uv run uvicorn server.main:app --reload
++```
++
++The server will start at `http://localhost:8000`
++
++### 3. Query Your Documents
++
++**Health Check:**
++```bash
++curl http://localhost:8000/health
++```
++
++**Ask Questions:**
++```bash
++curl -X POST http://localhost:8000/ask \
++  -H "Content-Type: application/json" \
++  -d '{
++    "question": "What is the main topic of the documents?",
++    "top_k": 5
++  }'
++```
++
++The API will return a streaming response with the answer based on the most relevant document chunks.
++
++## API Documentation
++
++Once the server is running, visit:
++- Swagger UI: `http://localhost:8000/docs`
++- ReDoc: `http://localhost:8000/redoc`
++
++### Endpoints
++
++#### `GET /health`
++Health check endpoint.
++
++**Response:**
++```json
++{
++  "status": "ok"
++}
++```
++
++#### `POST /ask`
++Query the indexed PDF documents.
++
++**Request Body:**
++```json
++{
++  "question": "Your question here",
++  "top_k": 5  // Number of relevant chunks to retrieve (optional, default: 5)
++}
++```
++
++**Response:**
++Returns a streaming text response with the answer based on the retrieved context.
++
++## Configuration
++
++Configuration settings are defined in `server/config.py`:
++
++- `CHROMA_PATH`: Path to ChromaDB storage (default: `./chroma`)
++- `COLLECTION_NAME`: ChromaDB collection name (default: `pdf_rag_system`)
++- `CHAT_MODEL`: Ollama chat model to use
++
++## How It Works
++
++1. **Indexing Phase**:
++   - PDFs are read and text is extracted
++   - Text is split into overlapping chunks (1000 chars with 200 char overlap)
++   - Each chunk is embedded using Ollama's `nomic-embed-text` model
++   - Embeddings are stored in ChromaDB with metadata (source file, chunk number)
++
++2. **Query Phase**:
++   - User question is embedded using the same model
++   - ChromaDB performs vector similarity search to find relevant chunks
++   - Top-K most relevant chunks are retrieved with their metadata
++   - Context is built from retrieved chunks
++   - Ollama LLM generates a streaming answer based on the context
++
++## Dependencies
++
++```toml
++chromadb>=1.4.1
++fastapi>=0.128.0
++ollama>=0.6.1
++pydantic>=2.12.5
++pypdf>=6.6.2
++uvicorn>=0.40.0
++```
++
++## License
++
++MIT License
++
++## Contributing
++
++Contributions are welcome! Please feel free to submit a Pull Request.
+diff --git a/main.py b/main.py
+new file mode 100644
+index 0000000..2c5ad7c
+--- /dev/null
++++ b/main.py
+@@ -0,0 +1,6 @@
++def main():
++    print("Hello from rag-system!")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/pyproject.toml b/pyproject.toml
+new file mode 100644
+index 0000000..e03b3eb
+--- /dev/null
++++ b/pyproject.toml
+@@ -0,0 +1,14 @@
++[project]
++name = "rag-system"
++version = "0.1.0"
++description = "Add your description here"
++readme = "README.md"
++requires-python = ">=3.12"
++dependencies = [
++    "chromadb>=1.4.1",
++    "fastapi>=0.128.0",
++    "ollama>=0.6.1",
++    "pydantic>=2.12.5",
++    "pypdf>=6.6.2",
++    "uvicorn>=0.40.0",
++]
+diff --git a/scripts/generate_embeddings.py b/scripts/generate_embeddings.py
+new file mode 100644
+index 0000000..1ba9e0a
+--- /dev/null
++++ b/scripts/generate_embeddings.py
+@@ -0,0 +1,81 @@
++from pypdf import PdfReader
++import ollama
++import chromadb
++import os
++
++client = chromadb.PersistentClient(path='./chroma')
++collection = client.get_or_create_collection(name="pdf_rag_system")
++
++
++def get_pdf_files(directory):
++    return [
++        os.path.join(directory, f)
++        for f in os.listdir(directory)
++        if f.lower().endswith(".pdf")
++    ]
++
++
++def load_pdf(pdf_path):
++    reader = PdfReader(pdf_path)
++    file_content = ""
++
++    for page in reader.pages:
++        file_content += page.extract_text()
++
++    return file_content
++
++
++def chunk_text(text, chunk_size=1000, chunk_overlap=200):
++    chunk = []
++    start = 0
++    while start < len(text):
++        end = min(start + chunk_size, len(text))
++        chunk.append(text[start:end])
++        start += chunk_size - chunk_overlap
++
++    return chunk
++
++def generate_embeddings(text):
++    result = ollama.embeddings(prompt=text, model="nomic-embed-text")
++    return result["embedding"]
++
++
++def get_indexed_pdfs():
++    results = collection.get(include=["metadatas"])
++
++    indexed_files = set()
++    for meta in results.get("metadatas", []):
++        if meta and "source" in meta:
++            indexed_files.add(meta["source"])
++
++    return indexed_files
++
++
++def index_path(path):
++    chunks = chunk_text(load_pdf(path))
++
++    for i, chunk in enumerate(chunks):
++        collection.add(
++            ids=[f"{path}_{i}"],
++            documents=[chunk],
++            embeddings=[generate_embeddings(chunk)],
++            metadatas=[{"source": path, "chunk": i}],
++        )
++
++def index_directory(directory):
++    indexed_pdfs = get_indexed_pdfs()
++    pdf_files = get_pdf_files(directory)
++
++    new_pdfs = set(pdf_files) - indexed_pdfs
++
++    if not new_pdfs:
++        return print("No new PDFs to index...")
++
++    for pdf in new_pdfs:
++        print(f"Indexing {pdf}...")
++        index_path(pdf)
++
++    print("Indexing complete")
++    
++if __name__ == "__main__":
++    index_directory("./pdf")
+\ No newline at end of file
+diff --git a/server/config.py b/server/config.py
+new file mode 100644
+index 0000000..35efbc5
+--- /dev/null
++++ b/server/config.py
+@@ -0,0 +1,4 @@
++CHROMA_PATH = "./chroma"
++COLLECTION_NAME = "pdf_rag_system"
++EMBEDDING_MODEL = "nomic-embed-text"
++CHAT_MODEL = "llama3"
+diff --git a/server/croma_client.py b/server/croma_client.py
+new file mode 100644
+index 0000000..cdd5fb9
+--- /dev/null
++++ b/server/croma_client.py
+@@ -0,0 +1,36 @@
++from .config import CHROMA_PATH, COLLECTION_NAME
++import chromadb
++import ollama
++
++class ChromaClient:
++    def __init__(self):
++        self.client = chromadb.PersistentClient(path=CHROMA_PATH)
++        self.collection = self.client.get_or_create_collection(name=COLLECTION_NAME)
++
++    def generate_embeddings(self, text):
++        result = ollama.embeddings(prompt=text, model="nomic-embed-text")
++        return result["embedding"]
++
++    def search(self, query, k) -> chromadb.QueryResult:
++        query_embedding = self.generate_embeddings(query)
++        
++        results = self.collection.query(
++            query_embeddings=[query_embedding],
++            n_results=k,
++            include=["metadatas", "documents", "distances"],
++        )
++
++        return results
++    
++    def build_context(self, results: chromadb.QueryResult) -> str:
++        documents = results["documents"][0]
++        metadatas = results["metadatas"][0]
++
++        context_chunks = []
++
++        for doc, meta in zip(documents, metadatas):
++            context_chunks.append(
++                f"[Source: {meta['source']} | Chunk: {meta['chunk']}]\n{doc}"
++            )
++
++        return "\n\n---\n\n".join(context_chunks)
+diff --git a/server/dependencies.py b/server/dependencies.py
+new file mode 100644
+index 0000000..f81e9f6
+--- /dev/null
++++ b/server/dependencies.py
+@@ -0,0 +1,6 @@
++from functools import lru_cache
++from .croma_client import ChromaClient
++
++@lru_cache
++def get_chroma_client() -> ChromaClient:
++    return ChromaClient()
+diff --git a/server/llm.py b/server/llm.py
+new file mode 100644
+index 0000000..beadab8
+--- /dev/null
++++ b/server/llm.py
+@@ -0,0 +1,32 @@
++import ollama
++from .config import CHAT_MODEL
++
++def stream_answer(question: str, context: str):
++    system_prompt = """
++        You are a helpful assistant.
++        Answer the question ONLY using the provided context.
++        If the answer is not in the context, say you don't know.
++        Be concise, clear, and human-readable.
++    """
++
++    stream = ollama.chat(
++        model=CHAT_MODEL,
++        messages=[
++            {"role": "system", "content": system_prompt},
++            {
++                "role": "user",
++                "content": f"""
++                    Context:
++                    {context}
++
++                    Question:
++                    {question}
++                """
++            }
++        ],
++        stream=True
++    )
++
++    for chunk in stream:
++        if "message" in chunk:
++            yield chunk["message"]["content"]
+diff --git a/server/main.py b/server/main.py
+new file mode 100644
+index 0000000..ac485c7
+--- /dev/null
++++ b/server/main.py
+@@ -0,0 +1,31 @@
++from fastapi import FastAPI, Depends
++from fastapi.responses import StreamingResponse
++from server.dependencies import get_chroma_client
++from .croma_client import ChromaClient
++from pydantic import BaseModel
++from .llm import stream_answer
++
++app = FastAPI(
++    title="PDF RAG System",
++    description="A PDF RAG system built with FastAPI and ChromaDB",
++    version="0.0.1",
++)
++
++class AskRequest(BaseModel):
++    question: str
++    top_k: int = 5
++
++@app.get("/health")
++def read_root():
++    return {"status": "ok"}
++
++@app.post("/ask")
++def ask(
++    request: AskRequest,
++    chroma: ChromaClient = Depends(get_chroma_client)
++):
++    results = chroma.search(request.question, request.top_k)
++    context = chroma.build_context(results)
++    generator = stream_answer(request.question, context)
++
++    return StreamingResponse(generator, media_type="text/plain")
